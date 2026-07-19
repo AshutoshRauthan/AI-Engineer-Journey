@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables / secrets
+.env
+
+# Virtual environment
+.venv/
+
+# VS Code workspace settings
+*.code-workspace
