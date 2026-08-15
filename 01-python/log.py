@@ -9,7 +9,7 @@ import logging
 
 logger=logging.getLogger(__name__)
 
-#create handler
+#create handler - like - file handler, stream handler, SMTP handler, HTTP handler, Rotating file handler, Timed rotating file handler
 stream_h=logging.StreamHandler()
 file_h=logging.FileHandler('file.log')
 
@@ -32,3 +32,5 @@ import logging.config
 logging.config.fileConfig('logging.conf')
 logger=logging.getLogger('logger')
 logger.debug("This is a debug message")
+
+from logging.handlers import RotatingFileHandler

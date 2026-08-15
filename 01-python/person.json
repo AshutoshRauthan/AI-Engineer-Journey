@@ -1,0 +1,12 @@
+{
+    "age": 21,
+    "city": "DDN",
+    "country": "India",
+    "name": "ashu",
+    "skills": [
+        "python",
+        "c",
+        "c++"
+    ],
+    "vegetarian": true
+}
