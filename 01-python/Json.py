@@ -30,3 +30,4 @@ class UserEncoder(JSONEncoder):
 User =user("ashu",21)
 userJSON=UserEncoder().encode(User)
 print(userJSON)
+ 
